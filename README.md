@@ -1,4 +1,4 @@
-# @appneural/plugin-docs
+# @appneural/cli-plugin-docs
 
 plugin-docs plugin for APPNEURAL CLI
 
